@@ -32,7 +32,7 @@ https://vault-in.hdel.co.kr:8070/api/findPartInfoWithList
 
 ### Response Columns
 
-- 반환갑은 List 형식에 부품의 객체가 담겨져 있다.
+- 반환 값은 List 형식에 부품의 객체가 담겨져 있다.
 - 형식: ArrayList< 부품(자재) 객체 >
 - 부품(자재) 객체의 속성(컬럼)은 아래와 같다.
 
