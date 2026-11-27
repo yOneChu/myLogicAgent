@@ -27,6 +27,7 @@ trigger: always_on
     - 호출방식 : GET
     - API : https://vault-in.hdel.co.kr:8070/api/getLogicVerifyAsDB?key=subae&type=QUERY_EXECUTE_API
     - 반환타입 : String
+  7) 특성코드 : `/master_data/엘리베이터_특성코드.csv`
 
 ---
 
